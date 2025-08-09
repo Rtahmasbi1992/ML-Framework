@@ -1,0 +1,12 @@
+# Requirements for ANN.py (CPU-only TensorFlow by default)
+# Tested with Python 3.10–3.11
+
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+scikit-learn==1.5.1
+deap==1.4.1
+shap==0.45.1
+absl-py==2.1.0
+# CPU TensorFlow build; change to a GPU build if you have CUDA/cuDNN properly installed
+tensorflow==2.15.0.post1

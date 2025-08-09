@@ -1,0 +1,10 @@
+# Requirements for XGBR.py
+# Tested with Python 3.10–3.11
+
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+scikit-learn==1.5.1
+deap==1.4.1
+shap==0.45.1
+xgboost==2.1.1
